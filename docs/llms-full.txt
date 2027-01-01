@@ -309,7 +309,7 @@ I check 100 paper titles + abstracts, I skim through maybe 10, I read carefully 
 I will try to show what I am looking for and also a formulate for myself what is going on inside of my “wet neural network” when staring on arXiv-sanity page. I ask myself the following questions, and if the answer is “yes” on some of them, the paper is going to be downloaded. By “read” in this section I mean “skim through abstract, conclusions, tables and figures to decide”.
 - My areas? Yes -> read.
 
-[WxBS (image matching)](https://ducha-aiki.github.io/wide-baseline-stereo-blog/), 3d reconstruction, image retrieval, metric learning, RANSAC, CNN initialization.
+[WxBS (image matching)](https://wbs.dmytro.ai/), 3d reconstruction, image retrieval, metric learning, RANSAC, CNN initialization.
 - Opens a new (sub-)area of research? Yes -> read.
 
 E.g. first papers on GAN, NERF, Transformers, Lottery ticket hypothesis. It does not matter if the area is not relevant for me, e.g. image-to-image translation. New area papers are always worth to read.
