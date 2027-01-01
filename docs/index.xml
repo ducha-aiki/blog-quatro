@@ -181,8 +181,8 @@
 <p>In the era of SWE-bench and various arenas for LLMs, the question “can LLMs code?” is obsolete. Of course, they can and I personally use ChatGPT and Sonnet4 daily. They are good.</p>
 <p>Now, the real question is – if the LLMs are so good, why students are struggling with coding assignments for computer vision course every year? Does Chat have any problem with coding the gaussian blur? Are students very honest and not using it at all? Are they using LLMs, but something is wrong?</p>
 <p>Those are the questions, which I have tried to answer last semester.</p>
-<section id="what-is-part-of-the-course-about-image-matching" class="level4">
-<h4 class="anchored" data-anchor-id="what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</h4>
+<section id="what-is-part-of-the-course-about-image-matching" class="level3">
+<h3 class="anchored" data-anchor-id="what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</h3>
 <p>I do the lectures and labs on the image matching part of the computer vision. During the series of 5 assignments, students have to implement:</p>
 <ol type="1">
 <li>Gaussian blurring and patch extraction</li>
@@ -194,8 +194,8 @@
 <p>Students have got the <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/start">lectures with a theory</a>, <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/labs/2_correspondence_problem/start">course wiki with task descriptions</a> and <a href="https://github.com/ducha-aiki/mpv-templates-backup">assignment templates</a> with API of the functions they have to implement. Most of the assignments are evaluated automatically by unit-tests and benchmarks on university server.</p>
 <p>In the end, result should look like this (the widgets are provided with templates). <img src="https://blog.dmytro.ai/posts/2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-1-image-2.png" class="img-fluid" alt="image-2.png"></p>
 </section>
-<section id="how-to-test-llms-for-this" class="level4">
-<h4 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h4>
+<section id="how-to-test-llms-for-this" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h3>
 <p>Obviously, there are many possible ways of doing it. I have selected the following: I copy-paste 3 verbatims in a single message. The structure is :</p>
 <ul>
 <li>Please, implement {<code>ASSIGNMENT-DESCRIPTION</code>}</li>
@@ -204,8 +204,8 @@
 </ul>
 <p>This would be (almost) fair to an LLM, as it would have the same information, as the student, except the images. It also would imitate a prompt from a reasonable, but lazy student.</p>
 <p>An real (shortened) example would be:</p>
-<section id="example-prompt" class="level5">
-<h5 class="anchored" data-anchor-id="example-prompt">Example prompt</h5>
+<section id="example-prompt" class="level4">
+<h4 class="anchored" data-anchor-id="example-prompt">Example prompt</h4>
 <pre><code>Please, implement imagefiltering.py - file with the following methods implemented:
 gaussian1d, gaussian_deriv1d - functions for computing Gaussian function and its first derivative.
 </code></pre>
@@ -554,8 +554,8 @@ font-style: inherit;">return</span> out</span></code></pre></div>
 <h2 class="anchored" data-anchor-id="use-arxiv-sanity-not-arxiv-feed">Use arXiv-sanity, not arXiv feed</h2>
 <p>First, given the over-whelming popularity of this site, sometimes it is down. That is good - if it is down, then I do not check papers today. Nothing bad would happen is I skip paper reading today.</p>
 <p>Second, it shows first 8 pages thumbnails and the abstracts. This helps to make a more informed decision on whether to download the paper or not.</p>
-<section id="additional-filtered-sources-of-papers" class="level4">
-<h4 class="anchored" data-anchor-id="additional-filtered-sources-of-papers">Additional (filtered) sources of papers</h4>
+<section id="additional-filtered-sources-of-papers" class="level3">
+<h3 class="anchored" data-anchor-id="additional-filtered-sources-of-papers">Additional (filtered) sources of papers</h3>
 <ol type="1">
 <li><p>Twitter feed. My twitter is very curated – if someone tweets about the paper, it is going to be relevant</p></li>
 <li><p>ResearchGate “You have a new citation of”. That is mostly the way how I find about the papers, which use <a href="https://github.com/kornia/kornia">kornia</a>, to be promoted on <a href="https://twitter.com/kornia_foss">kornia twitter</a></p></li>

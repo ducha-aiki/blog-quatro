@@ -410,7 +410,7 @@ def enhance_pages(posts_info: list[dict]) -> int:
             head_injections.append(
                 f'<link rel="canonical" href="{html.escape(url, quote=True)}">'
             )
-        if "/llms.txt" not in source:
+        if f'href="{SITE_URL}/llms.txt"' not in source:
             head_injections.append(
                 f'<link rel="alternate" type="text/plain" href="{SITE_URL}/llms.txt" title="LLM summary">'
             )

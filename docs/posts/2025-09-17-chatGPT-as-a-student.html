@@ -127,6 +127,8 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 <meta name="twitter:site" content="@ducha_aiki">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html">
+<link rel="alternate" type="text/plain" href="https://blog.dmytro.ai/llms.txt" title="LLM summary">
+<link rel="alternate" type="text/markdown" href="https://blog.dmytro.ai/llms-full.txt" title="Full blog content for LLMs">
 <meta property="og:url" content="https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="article">
@@ -295,6 +297,8 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   <ul>
   <li><a href="#coding-assignments-in-chatgptcursor-era" id="toc-coding-assignments-in-chatgptcursor-era" class="nav-link active" data-scroll-target="#coding-assignments-in-chatgptcursor-era">Coding assignments in ChatGPT/Cursor era</a>
   <ul class="collapse">
+  <li><a href="#what-is-part-of-the-course-about-image-matching" id="toc-what-is-part-of-the-course-about-image-matching" class="nav-link" data-scroll-target="#what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</a></li>
+  <li><a href="#how-to-test-llms-for-this" id="toc-how-to-test-llms-for-this" class="nav-link" data-scroll-target="#how-to-test-llms-for-this">How to test LLMs for this?</a></li>
   <li><a href="#evaluation" id="toc-evaluation" class="nav-link" data-scroll-target="#evaluation">Evaluation</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion?</a></li>
   </ul></li>
@@ -313,8 +317,8 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 <p>In the era of SWE-bench and various arenas for LLMs, the question “can LLMs code?” is obsolete. Of course, they can and I personally use ChatGPT and Sonnet4 daily. They are good.</p>
 <p>Now, the real question is – if the LLMs are so good, why students are struggling with coding assignments for computer vision course every year? Does Chat have any problem with coding the gaussian blur? Are students very honest and not using it at all? Are they using LLMs, but something is wrong?</p>
 <p>Those are the questions, which I have tried to answer last semester.</p>
-<section id="what-is-part-of-the-course-about-image-matching" class="level4">
-<h4 class="anchored" data-anchor-id="what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</h4>
+<section id="what-is-part-of-the-course-about-image-matching" class="level3">
+<h3 class="anchored" data-anchor-id="what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</h3>
 <p>I do the lectures and labs on the image matching part of the computer vision. During the series of 5 assignments, students have to implement:</p>
 <ol type="1">
 <li>Gaussian blurring and patch extraction</li>
@@ -326,8 +330,8 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 <p>Students have got the <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/start">lectures with a theory</a>, <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/labs/2_correspondence_problem/start">course wiki with task descriptions</a> and <a href="https://github.com/ducha-aiki/mpv-templates-backup">assignment templates</a> with API of the functions they have to implement. Most of the assignments are evaluated automatically by unit-tests and benchmarks on university server.</p>
 <p>In the end, result should look like this (the widgets are provided with templates). <img src="2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-1-image-2.png" class="img-fluid" alt="image-2.png" width="1674" height="970" loading="lazy" decoding="async"></p>
 </section>
-<section id="how-to-test-llms-for-this" class="level4">
-<h4 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h4>
+<section id="how-to-test-llms-for-this" class="level3">
+<h3 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h3>
 <p>Obviously, there are many possible ways of doing it. I have selected the following: I copy-paste 3 verbatims in a single message. The structure is :</p>
 <ul>
 <li>Please, implement {<code>ASSIGNMENT-DESCRIPTION</code>}</li>
@@ -336,8 +340,8 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 </ul>
 <p>This would be (almost) fair to an LLM, as it would have the same information, as the student, except the images. It also would imitate a prompt from a reasonable, but lazy student.</p>
 <p>An real (shortened) example would be:</p>
-<section id="example-prompt" class="level5">
-<h5 class="anchored" data-anchor-id="example-prompt">Example prompt</h5>
+<section id="example-prompt" class="level4">
+<h4 class="anchored" data-anchor-id="example-prompt">Example prompt</h4>
 <pre><code>Please, implement imagefiltering.py - file with the following methods implemented:
 gaussian1d, gaussian_deriv1d - functions for computing Gaussian function and its first derivative.
 </code></pre>
