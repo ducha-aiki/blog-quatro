@@ -1,1 +1,6 @@
 /* css styles */
+
+/* Preserve natural aspect ratio on listing thumbnails when width/height attributes are set */
+div.quarto-post .thumbnail img {
+  height: auto;
+}
