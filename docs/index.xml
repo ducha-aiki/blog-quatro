@@ -192,7 +192,7 @@
 <li>Assemble altogether into image matching pipeline.</li>
 </ol>
 <p>Students have got the <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/start">lectures with a theory</a>, <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/labs/2_correspondence_problem/start">course wiki with task descriptions</a> and <a href="https://github.com/ducha-aiki/mpv-templates-backup">assignment templates</a> with API of the functions they have to implement. Most of the assignments are evaluated automatically by unit-tests and benchmarks on university server.</p>
-<p>In the end, result should look like this (the widgets are provided with templates). <img src="https://blog.dmytro.ai/posts/2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-1-image-2.png" class="img-fluid" alt="image-2.png"></p>
+<p>In the end, result should look like this (the widgets are provided with templates). <img src="https://blog.dmytro.ai/posts/2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-1-image-2.png" class="img-fluid" alt="Image matching widget showing 198 inliers and 170 outliers across two views."></p>
 </section>
 <section id="how-to-test-llms-for-this" class="level3">
 <h3 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h3>
@@ -212,7 +212,7 @@ gaussian1d, gaussian_deriv1d - functions for computing Gaussian function and its
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://blog.dmytro.ai/posts/2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-2-image-4.png" class="img-fluid figure-img"></p>
-<figcaption>image-4.png</figcaption>
+<figcaption>Assignment to implement a one-dimensional Gaussian and its first derivative.</figcaption>
 </figure>
 </div>
 <div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><span class="im" style="color: #00769E;

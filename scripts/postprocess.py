@@ -9,19 +9,19 @@ discoverability that Quarto does not emit natively:
 4. JSON-LD structured data (Blog / BlogPosting / ProfilePage / Person).
 5. Image SEO & CLS prevention: propagate alt from <figcaption>/listing title,
    inject local image width/height, and add loading="lazy" decoding="async".
-6. Agent discoverability: generate llms.txt + llms-full.txt and inject
+6. Agent discoverability: export each article as Markdown, generate llms.txt + llms-full.txt and inject
    <link rel="alternate"> autodiscovery tags.
 """
 
-from html.parser import HTMLParser
 import html
 import json
 import os
 import re
 import struct
+import subprocess
 import sys
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import unquote, urljoin
 
 SITE_URL = "https://blog.dmytro.ai"
 SITE_TITLE = "Dmytro's Blog"
@@ -406,6 +406,17 @@ def enhance_pages(posts_info: list[dict]) -> int:
         )
 
         head_injections: list[str] = []
+        if rel.startswith("/posts/"):
+            article_url = html.escape(url.removesuffix(".html") + ".md", quote=True)
+            if f'href="{article_url}"' not in source:
+                head_injections.append(
+                    f'<link rel="alternate" type="text/markdown" href="{article_url}" title="Article in Markdown">'
+                )
+                source = source.replace(
+                    "For AI agents: ",
+                    f'For AI agents: <a href="{article_url}">Article Markdown</a> · ',
+                    1,
+                )
         if 'rel="canonical"' not in source:
             head_injections.append(
                 f'<link rel="canonical" href="{html.escape(url, quote=True)}">'
@@ -450,90 +461,57 @@ def enhance_pages(posts_info: list[dict]) -> int:
     return updated
 
 
-class MainMarkdownExtractor(HTMLParser):
-    """Extract clean readable Markdown from Quarto's <main id="quarto-document-content">."""
+def export_article(post: dict, post_names: set[str]) -> str:
+    """Convert the rendered article, including notebook outputs and references."""
+    page = post["page"]
+    source = page.read_text(encoding="utf-8")
+    main = re.search(r'<main\b[^>]*id="quarto-document-content"[^>]*>(.*?)</main>', source, re.S)
+    if not main:
+        raise ValueError(f"No article body in {page}")
+    body = main.group(1)
+    for target in re.findall(r'<a\b[^>]* href="([^"]+)"', body):
+        if target.startswith(("#ref-", "#call-")) and f'id="{target[1:]}"' not in body:
+            raise ValueError(f"{page}: unresolved citation {target}")
+        href = urljoin(post["url"], target).split("#", 1)[0].split("?", 1)[0]
+        if href.startswith(SITE_URL + "/posts/") and href.endswith(".html"):
+            filename = unquote(href.rsplit("/", 1)[1])
+            if filename not in post_names:
+                raise ValueError(f"{page}: unknown article {target}")
 
-    SKIP_TAGS = {"script", "style", "nav", "header", "button", "svg"}
+    # Resolve relative images and citation fragments against the canonical HTML.
+    def absolute_link(match: re.Match) -> str:
+        url = urljoin(post["url"], html.unescape(match[2]))
+        return f'{match[1]}"{html.escape(url, quote=True)}"'
 
-    def __init__(self) -> None:
-        super().__init__()
-        self.in_main = False
-        self.main_depth = 0
-        self.skip_depth = 0
-        self.in_pre = False
-        self.out: list[str] = []
-        self.href_stack: list[str] = []
+    body = re.sub(r'(<(?:img\b[^>]*?\bsrc|a\b[^>]*?\bhref)=)"([^"]*)"', absolute_link, body)
 
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        d = dict(attrs)
-        if tag == "main" and d.get("id") == "quarto-document-content":
-            self.in_main = True
-            self.main_depth = 1
-            return
-        if not self.in_main:
-            return
-        if tag == "main":
-            self.main_depth += 1
-        if tag in self.SKIP_TAGS or "quarto-title-block" in (d.get("class") or ""):
-            self.skip_depth += 1
-            return
-        if self.skip_depth:
-            return
-        if tag in ("h1", "h2", "h3", "h4"):
-            lvl = min(int(tag[1]) + 1, 6)
-            self.out.append(f"\n\n{'#' * lvl} ")
-        elif tag == "p":
-            self.out.append("\n\n")
-        elif tag == "li":
-            self.out.append("\n- ")
-        elif tag == "pre":
-            self.in_pre = True
-            self.out.append("\n\n```\n")
-        elif tag == "a":
-            self.href_stack.append(d.get("href") or "")
-            self.out.append("[")
-        elif tag == "img":
-            alt = (d.get("alt") or "").strip()
-            if alt:
-                self.out.append(f"\n*[Image: {alt}]*\n")
+    # Quarto repeats a figure's description as both alt text and a caption.
+    def deduplicate_caption(match: re.Match) -> str:
+        alt = re.search(r'\balt="([^"]*)"', match[1])
+        if alt and html.unescape(alt[1]).split() == html.unescape(match[2]).split():
+            return match[1] + "</figure>"
+        return match[0]
 
-    def handle_endtag(self, tag: str) -> None:
-        if not self.in_main:
-            return
-        if tag == "main":
-            self.main_depth -= 1
-            if self.main_depth == 0:
-                self.in_main = False
-            return
-        if self.skip_depth:
-            if tag in self.SKIP_TAGS or tag == "header":
-                self.skip_depth = max(0, self.skip_depth - 1)
-            return
-        if tag == "pre" and self.in_pre:
-            self.in_pre = False
-            self.out.append("\n```\n")
-        elif tag == "a" and self.href_stack:
-            href = self.href_stack.pop()
-            if href and href.startswith(("http://", "https://")):
-                self.out.append(f"]({href})")
-            else:
-                self.out.append("]")
-
-    def handle_data(self, data: str) -> None:
-        if not self.in_main or self.skip_depth:
-            return
-        if self.in_pre:
-            self.out.append(data)
-        else:
-            cleaned = re.sub(r"\s+", " ", data)
-            self.out.append(cleaned)
-
-    def markdown(self) -> str:
-        text = "".join(self.out).replace("\u00a0", " ")
-        text = re.sub(r"\[\s*\]", "", text)
-        text = "\n".join(line.rstrip() for line in text.splitlines())
-        text = re.sub(r"\n{3,}", "\n\n", text)
-        return text.strip()
+    body = re.sub(r'(<figure\b(?:(?!</figure>).)*?)<figcaption[^>]*>(.*?)</figcaption>\s*</figure>',
+                  deduplicate_caption, body, flags=re.S)
+    # Pandoc uses the first class on <pre> as the fenced block language.
+    body = body.replace('<pre class="sourceCode ', '<pre class="')
+    # Fence untyped outputs too, so neighboring code blocks stay separate.
+    body = body.replace("<pre>", '<pre class="text">')
+    markdown = subprocess.run(
+        ["quarto", "pandoc", "--from=html-native_divs-native_spans+tex_math_single_backslash",
+         "--to=gfm-raw_html", "--wrap=none"],
+        input=body, stdout=subprocess.PIPE, encoding="utf-8", check=True,
+    ).stdout.strip()
+    if not markdown:
+        raise ValueError(f"Empty Markdown export for {page}")
+    header = (
+        f"# {post['title']}\n\n"
+        f"Dmytro Mishkin · {post['date']} · [Original article]({post['url']})\n\n"
+        f"{post['description']}\n\n"
+    )
+    page.with_suffix(".md").write_text(header + markdown + "\n", encoding="utf-8")
+    return markdown
 
 
 def collect_posts() -> list[dict]:
@@ -609,10 +587,9 @@ def write_llms_files(posts: list[dict]) -> None:
         f"RSS: {SITE_URL}/index.xml",
         "",
     ]
+    post_names = {post["page"].name for post in posts}
     for p in posts:
-        source = p["page"].read_text(encoding="utf-8")
-        ext = MainMarkdownExtractor()
-        ext.feed(source)
+        markdown = export_article(p, post_names)
         cats = ", ".join(p["categories"])
         full_lines += [
             "---",
@@ -625,7 +602,7 @@ def write_llms_files(posts: list[dict]) -> None:
         ]
         if cats:
             full_lines.append(f"- Topics: {cats}")
-        full_lines += ["", ext.markdown(), ""]
+        full_lines += ["", markdown, ""]
 
     (OUT_DIR / "llms-full.txt").write_text("\n".join(full_lines) + "\n", encoding="utf-8")
 
