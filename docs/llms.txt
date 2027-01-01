@@ -2,16 +2,25 @@
 
 > Computer vision, image matching, deep learning and academic life — notes by Dmytro Mishkin, PhD.
 
-Written by Dmytro Mishkin, PhD — computer vision researcher and consultant,
-maintainer of the Kornia library. Full CV, publications and talks: https://dmytro.ai
+Written by Dmytro Mishkin, PhD — computer vision researcher and consultant
+(currently not taking consulting projects), maintainer of Kornia.
+
+- Contact: ducha.aiki@gmail.com
+- Homepage & full CV: https://dmytro.ai/ (LLM summary: https://dmytro.ai/llms.txt)
+- Full blog text (Markdown): https://blog.dmytro.ai/llms-full.txt
+- RSS feed: https://blog.dmytro.ai/index.xml
 
 ## Posts
 
-- [AI: Enabling, Productivity and Mental Health](https://blog.dmytro.ai/posts/2026-08-12-ai-enablement-productivity-mental-health.html): What changed in 3 years?
-- [Beer or Trdelnik or The Tale of Data in Computer Vision](https://blog.dmytro.ai/posts/2025-12-23-Beer-or-trdelnik-data-tale.html): Some fun for the Vision and Sport Summer School
-- [How ChatGPT fared in computer vision course homeworks at CTU in Prague](https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html): Better than average human?
-- [How I cope with the flood of arXiv papers](https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html): hope, that it could help you as well
+- [AI: Enabling, Productivity and Mental Health](https://blog.dmytro.ai/posts/2026-08-12-ai-enablement-productivity-mental-health.html) (2026-08-12): Reflections on three years of using AI coding tools in computer vision R&D, university teaching, and personal projects — productivity vs. mental health.
+- [Beer or Trdelnik or The Tale of Data in Computer Vision](https://blog.dmytro.ai/posts/2025-12-23-Beer-or-trdelnik-data-tale.html) (2025-12-23): A hands-on Vision and Sports Summer School experiment showing why dataset curation matters more than model tuning in computer vision.
+- [How ChatGPT fared in computer vision course homeworks at CTU in Prague](https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html) (2025-09-17): Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.
+- [How I cope with the flood of arXiv papers](https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html) (2021-02-18): A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.
 
-## Optional
+## Elsewhere
 
 - [About](https://blog.dmytro.ai/about.html): Dmytro Mishkin, PhD — computer vision researcher and consultant, Kornia maintainer, author of HardNet, AffNet and LSUV initialization.
+- [Wide Baseline Stereo Blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/): long-form technical series on wide baseline stereo, local features, RANSAC, and image matching challenges.
+- [Google Scholar](https://scholar.google.com/citations?user=H72QiF0AAAAJ)
+- [ORCID](https://orcid.org/0000-0001-8205-6718)
+- [GitHub](https://github.com/ducha-aiki)

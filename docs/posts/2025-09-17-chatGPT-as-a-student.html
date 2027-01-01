@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Dmytro Mishkin">
 <meta name="dcterms.date" content="2025-09-17">
-<meta name="description" content="Better than average human?">
+<meta name="description" content="Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.">
 
 <title>How ChatGPT fared in computer vision course homeworks at CTU in Prague – Dmytro’s Blog</title>
 <style>
@@ -116,16 +117,84 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="How ChatGPT fared in computer vision course homeworks at CTU in Prague – Dmytro’s Blog">
-<meta property="og:description" content="Better than average human?">
+<meta property="og:description" content="Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.">
 <meta property="og:image" content="https://blog.dmytro.ai/posts/images/sift-gpt.jpg">
 <meta property="og:site_name" content="Dmytro's Blog">
 <meta name="twitter:title" content="How ChatGPT fared in computer vision course homeworks at CTU in Prague – Dmytro’s Blog">
-<meta name="twitter:description" content="Better than average human?">
+<meta name="twitter:description" content="Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.">
 <meta name="twitter:image" content="https://blog.dmytro.ai/posts/images/sift-gpt.jpg">
 <meta name="twitter:creator" content="@ducha_aiki">
 <meta name="twitter:site" content="@ducha_aiki">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html">
+<meta property="og:url" content="https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2025-09-17">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html#article",
+      "headline": "How ChatGPT fared in computer vision course homeworks at CTU in Prague",
+      "description": "Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.",
+      "url": "https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://dmytro.ai/#person"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://blog.dmytro.ai/#blog",
+        "name": "Dmytro's Blog",
+        "url": "https://blog.dmytro.ai/"
+      },
+      "datePublished": "2025-09-17",
+      "image": "https://blog.dmytro.ai/posts/images/sift-gpt.jpg",
+      "keywords": [
+        "computer vision",
+        "research",
+        "teaching",
+        "AI"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dmytro.ai/#person",
+      "name": "Dmytro Mishkin",
+      "givenName": "Dmytro",
+      "familyName": "Mishkin",
+      "honorificSuffix": "PhD",
+      "alternateName": [
+        "ducha-aiki",
+        "ducha_aiki",
+        "oldufo"
+      ],
+      "url": "https://dmytro.ai/",
+      "image": "https://dmytro.ai/photo.jpg",
+      "email": "mailto:ducha.aiki@gmail.com",
+      "sameAs": [
+        "https://dmytro.ai/",
+        "https://scholar.google.com/citations?user=H72QiF0AAAAJ",
+        "https://orcid.org/0000-0001-8205-6718",
+        "https://github.com/ducha-aiki",
+        "https://x.com/ducha_aiki",
+        "https://www.linkedin.com/in/dmytromishkin/",
+        "https://sigmoid.social/@ducha_aiki",
+        "https://www.kaggle.com/oldufo",
+        "https://ducha-aiki.github.io/wide-baseline-stereo-blog/",
+        "https://cmp.felk.cvut.cz/~mishkdmy/"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 
 <body class="nav-fixed">
@@ -180,9 +249,10 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">How ChatGPT fared in computer vision course homeworks at CTU in Prague</h1>
+            <p class="subtitle lead">Better than average human?</p>
                   <div>
         <div class="description">
-          Better than average human?
+          Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.
         </div>
       </div>
                           <div class="quarto-categories">
@@ -197,6 +267,12 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   
   <div class="quarto-title-meta">
 
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Dmytro Mishkin </p>
+            </div>
+    </div>
       
       <div>
       <div class="quarto-title-meta-heading">Published</div>
@@ -219,8 +295,6 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   <ul>
   <li><a href="#coding-assignments-in-chatgptcursor-era" id="toc-coding-assignments-in-chatgptcursor-era" class="nav-link active" data-scroll-target="#coding-assignments-in-chatgptcursor-era">Coding assignments in ChatGPT/Cursor era</a>
   <ul class="collapse">
-  <li><a href="#what-is-part-of-the-course-about-image-matching" id="toc-what-is-part-of-the-course-about-image-matching" class="nav-link" data-scroll-target="#what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</a></li>
-  <li><a href="#how-to-test-llms-for-this" id="toc-how-to-test-llms-for-this" class="nav-link" data-scroll-target="#how-to-test-llms-for-this">How to test LLMs for this?</a></li>
   <li><a href="#evaluation" id="toc-evaluation" class="nav-link" data-scroll-target="#evaluation">Evaluation</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion?</a></li>
   </ul></li>
@@ -234,13 +308,13 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 
 
 
-<section id="coding-assignments-in-chatgptcursor-era" class="level1">
-<h1>Coding assignments in ChatGPT/Cursor era</h1>
+<section id="coding-assignments-in-chatgptcursor-era" class="level2">
+<h2 class="anchored" data-anchor-id="coding-assignments-in-chatgptcursor-era">Coding assignments in ChatGPT/Cursor era</h2>
 <p>In the era of SWE-bench and various arenas for LLMs, the question “can LLMs code?” is obsolete. Of course, they can and I personally use ChatGPT and Sonnet4 daily. They are good.</p>
 <p>Now, the real question is – if the LLMs are so good, why students are struggling with coding assignments for computer vision course every year? Does Chat have any problem with coding the gaussian blur? Are students very honest and not using it at all? Are they using LLMs, but something is wrong?</p>
 <p>Those are the questions, which I have tried to answer last semester.</p>
-<section id="what-is-part-of-the-course-about-image-matching" class="level3">
-<h3 class="anchored" data-anchor-id="what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</h3>
+<section id="what-is-part-of-the-course-about-image-matching" class="level4">
+<h4 class="anchored" data-anchor-id="what-is-part-of-the-course-about-image-matching">What is (part of) the course about? Image matching</h4>
 <p>I do the lectures and labs on the image matching part of the computer vision. During the series of 5 assignments, students have to implement:</p>
 <ol type="1">
 <li>Gaussian blurring and patch extraction</li>
@@ -250,10 +324,10 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 <li>Assemble altogether into image matching pipeline.</li>
 </ol>
 <p>Students have got the <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/start">lectures with a theory</a>, <a href="https://cw.fel.cvut.cz/wiki/courses/mpv/labs/2_correspondence_problem/start">course wiki with task descriptions</a> and <a href="https://github.com/ducha-aiki/mpv-templates-backup">assignment templates</a> with API of the functions they have to implement. Most of the assignments are evaluated automatically by unit-tests and benchmarks on university server.</p>
-<p>In the end, result should look like this (the widgets are provided with templates). <img src="2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-1-image-2.png" class="img-fluid" alt="image-2.png"></p>
+<p>In the end, result should look like this (the widgets are provided with templates). <img src="2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-1-image-2.png" class="img-fluid" alt="image-2.png" width="1674" height="970" loading="lazy" decoding="async"></p>
 </section>
-<section id="how-to-test-llms-for-this" class="level3">
-<h3 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h3>
+<section id="how-to-test-llms-for-this" class="level4">
+<h4 class="anchored" data-anchor-id="how-to-test-llms-for-this">How to test LLMs for this?</h4>
 <p>Obviously, there are many possible ways of doing it. I have selected the following: I copy-paste 3 verbatims in a single message. The structure is :</p>
 <ul>
 <li>Please, implement {<code>ASSIGNMENT-DESCRIPTION</code>}</li>
@@ -262,14 +336,14 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 </ul>
 <p>This would be (almost) fair to an LLM, as it would have the same information, as the student, except the images. It also would imitate a prompt from a reasonable, but lazy student.</p>
 <p>An real (shortened) example would be:</p>
-<section id="example-prompt" class="level4">
-<h4 class="anchored" data-anchor-id="example-prompt">Example prompt</h4>
+<section id="example-prompt" class="level5">
+<h5 class="anchored" data-anchor-id="example-prompt">Example prompt</h5>
 <pre><code>Please, implement imagefiltering.py - file with the following methods implemented:
 gaussian1d, gaussian_deriv1d - functions for computing Gaussian function and its first derivative.
 </code></pre>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-2-image-4.png" class="img-fluid figure-img"></p>
+<p><img src="2025-09-17-ChatGPT-as-a-student_files/figure-html/cell-1-2-image-4.png" class="img-fluid figure-img" alt="image-4.png" width="1772" height="662" loading="lazy" decoding="async"></p>
 <figcaption>image-4.png</figcaption>
 </figure>
 </div>
@@ -299,8 +373,8 @@ gaussian1d, gaussian_deriv1d - functions for computing Gaussian function and its
 <span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> out</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </section>
 </section>
-<section id="evaluation" class="level2">
-<h2 class="anchored" data-anchor-id="evaluation">Evaluation</h2>
+<section id="evaluation" class="level3">
+<h3 class="anchored" data-anchor-id="evaluation">Evaluation</h3>
 <p>During the course of the semester, I have prompted the <strong>4o</strong>, <strong>o3mini</strong>, <strong>o3 mini-hight</strong>, and <strong>o1</strong> OpenAI models the same way, saved the <code>.py</code> file and uploaded it to the automatic evaluation system. When the current assignment required the functions from the previous weeks, I imported the ground truth solution – assuming that the students could perfect them via multiple attempts (we allow up to ~50 attempts to reupload homework).</p>
 <p>Here are the results (I added GPT5 later):</p>
 <table class="caption-top table">
@@ -442,8 +516,8 @@ gaussian1d, gaussian_deriv1d - functions for computing Gaussian function and its
 </table>
 <p>Originally I wanted to evaluate all CV tasks from our course – including retrieval, CNN training, tracking. However, dirung the semester, OpenAI has been updating and changing their models a couple of times, and I lost the motivation to redo the work.</p>
 </section>
-<section id="conclusion" class="level2">
-<h2 class="anchored" data-anchor-id="conclusion">Conclusion?</h2>
+<section id="conclusion" class="level3">
+<h3 class="anchored" data-anchor-id="conclusion">Conclusion?</h3>
 <p>I believe, modern LLMs – even if in “single attempt” mode could easily ace university coding assignemnt. Even more so in “agentic” mode. Relying on ban for LLM usage is futile. Instead we should ask questions like - how do we teach people to do software engineering, and especially deep understanding of the algorithms in the ChatGPT era. The emphasis here on the understanding and the final result - good engineer, and not on the stupid things like “how can we prevent students from using LLMs”. We cannot.</p>
 <p>What is troubling to me, is when student could not get good results even with ChatGPT help.</p>
 
@@ -870,6 +944,19 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Dmytro Mishkin, PhD — <a href="https://dmytro.ai/">dmytro.ai</a> · <a href="https://ducha-aiki.github.io/wide-baseline-stereo-blog/">Wide Baseline Stereo Blog</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>For AI agents: <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="../index.xml">RSS</a></p>
+</div>
+  </div>
+</footer>
 
 
 

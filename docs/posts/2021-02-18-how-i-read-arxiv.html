@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Dmytro Mishkin">
 <meta name="dcterms.date" content="2021-02-18">
-<meta name="description" content="hope, that it could help you as well">
+<meta name="description" content="A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.">
 
 <title>How I cope with the flood of arXiv papers – Dmytro’s Blog</title>
 <style>
@@ -82,16 +83,83 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="How I cope with the flood of arXiv papers – Dmytro’s Blog">
-<meta property="og:description" content="hope, that it could help you as well">
+<meta property="og:description" content="A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.">
 <meta property="og:image" content="https://blog.dmytro.ai/posts/images/arxiv-sanity-small.jpg">
 <meta property="og:site_name" content="Dmytro's Blog">
 <meta name="twitter:title" content="How I cope with the flood of arXiv papers – Dmytro’s Blog">
-<meta name="twitter:description" content="hope, that it could help you as well">
+<meta name="twitter:description" content="A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.">
 <meta name="twitter:image" content="https://blog.dmytro.ai/posts/images/arxiv-sanity-small.jpg">
 <meta name="twitter:creator" content="@ducha_aiki">
 <meta name="twitter:site" content="@ducha_aiki">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html">
+<meta property="og:url" content="https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2021-02-18">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html#article",
+      "headline": "How I cope with the flood of arXiv papers",
+      "description": "A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.",
+      "url": "https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://dmytro.ai/#person"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://blog.dmytro.ai/#blog",
+        "name": "Dmytro's Blog",
+        "url": "https://blog.dmytro.ai/"
+      },
+      "datePublished": "2021-02-18",
+      "image": "https://blog.dmytro.ai/posts/images/arxiv-sanity-small.jpg",
+      "keywords": [
+        "arXiv",
+        "research",
+        "preprints"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dmytro.ai/#person",
+      "name": "Dmytro Mishkin",
+      "givenName": "Dmytro",
+      "familyName": "Mishkin",
+      "honorificSuffix": "PhD",
+      "alternateName": [
+        "ducha-aiki",
+        "ducha_aiki",
+        "oldufo"
+      ],
+      "url": "https://dmytro.ai/",
+      "image": "https://dmytro.ai/photo.jpg",
+      "email": "mailto:ducha.aiki@gmail.com",
+      "sameAs": [
+        "https://dmytro.ai/",
+        "https://scholar.google.com/citations?user=H72QiF0AAAAJ",
+        "https://orcid.org/0000-0001-8205-6718",
+        "https://github.com/ducha-aiki",
+        "https://x.com/ducha_aiki",
+        "https://www.linkedin.com/in/dmytromishkin/",
+        "https://sigmoid.social/@ducha_aiki",
+        "https://www.kaggle.com/oldufo",
+        "https://ducha-aiki.github.io/wide-baseline-stereo-blog/",
+        "https://cmp.felk.cvut.cz/~mishkdmy/"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 
 <body class="nav-fixed">
@@ -146,9 +214,10 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">How I cope with the flood of arXiv papers</h1>
+            <p class="subtitle lead">hope, that it could help you as well</p>
                   <div>
         <div class="description">
-          hope, that it could help you as well
+          A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.
         </div>
       </div>
                           <div class="quarto-categories">
@@ -162,6 +231,12 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   
   <div class="quarto-title-meta">
 
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Dmytro Mishkin </p>
+            </div>
+    </div>
       
       <div>
       <div class="quarto-title-meta-heading">Published</div>
@@ -188,10 +263,7 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
   <li><a href="#coarse-to-fine-scheme" id="toc-coarse-to-fine-scheme" class="nav-link" data-scroll-target="#coarse-to-fine-scheme">Coarse-to-fine scheme</a></li>
   </ul></li>
   <li><a href="#questions-to-ask-yourself" id="toc-questions-to-ask-yourself" class="nav-link" data-scroll-target="#questions-to-ask-yourself">Questions to ask yourself</a></li>
-  <li><a href="#use-arxiv-sanity-not-arxiv-feed" id="toc-use-arxiv-sanity-not-arxiv-feed" class="nav-link" data-scroll-target="#use-arxiv-sanity-not-arxiv-feed">Use arXiv-sanity, not arXiv feed</a>
-  <ul class="collapse">
-  <li><a href="#additional-filtered-sources-of-papers" id="toc-additional-filtered-sources-of-papers" class="nav-link" data-scroll-target="#additional-filtered-sources-of-papers">Additional (filtered) sources of papers</a></li>
-  </ul></li>
+  <li><a href="#use-arxiv-sanity-not-arxiv-feed" id="toc-use-arxiv-sanity-not-arxiv-feed" class="nav-link" data-scroll-target="#use-arxiv-sanity-not-arxiv-feed">Use arXiv-sanity, not arXiv feed</a></li>
   </ul>
 </nav>
     </div>
@@ -202,24 +274,24 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 
 
 
-<section id="i-dont" class="level1">
-<h1>I don’t</h1>
+<section id="i-dont" class="level2">
+<h2 class="anchored" data-anchor-id="i-dont">I don’t</h2>
 <p>OK, that is a joke – I believe that I am dealing with the tons of papers rather fine. Here is how.</p>
 </section>
-<section id="how-and-where-to-look" class="level1">
-<h1>How and where to look?</h1>
+<section id="how-and-where-to-look" class="level2">
+<h2 class="anchored" data-anchor-id="how-and-where-to-look">How and where to look?</h2>
 <ol type="1">
 <li><p><strong>Coarse-to-fine or Funnel</strong>. I <strong>check 100</strong> paper titles + abstracts, I <strong>skim through maybe 10</strong>, I <strong>read one or two</strong> papers carefully .</p></li>
 <li><p>“<strong>Features</strong>” I looks for: topic, theory/practice, figures quality, field crowdness, potential impact.</p></li>
 <li><p><strong>arXiv-sanity</strong> as a main provider and the other sources.</p></li>
 </ol>
-<section id="coarse-to-fine-scheme" class="level2">
-<h2 class="anchored" data-anchor-id="coarse-to-fine-scheme">Coarse-to-fine scheme</h2>
+<section id="coarse-to-fine-scheme" class="level3">
+<h3 class="anchored" data-anchor-id="coarse-to-fine-scheme">Coarse-to-fine scheme</h3>
 <p>I check 100 paper titles + abstracts, I skim through maybe 10, I read carefully one or two papers. Why? The most of papers are not relevant to me as a computer vision researcher. Some of the papers are bad. From those, which are good, the most important thing is their main message, not some details. And only little number of papers are worth reading – for me. For you that would be different 1 or 2 papers out of 100, but likely not more.</p>
 </section>
 </section>
-<section id="questions-to-ask-yourself" class="level1">
-<h1>Questions to ask yourself</h1>
+<section id="questions-to-ask-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="questions-to-ask-yourself">Questions to ask yourself</h2>
 <p>I will try to show what I am looking for and also a formulate for myself what is going on inside of my “wet neural network” when staring on arXiv-sanity page. I ask myself the following questions, and if the answer is “yes” on some of them, the paper is going to be downloaded. By “read” in this section I mean “skim through abstract, conclusions, tables and figures to decide”.</p>
 <ul>
 <li><strong>My areas? Yes -&gt; read</strong>.</li>
@@ -254,12 +326,12 @@ gtag('config', 'G-Y4BPJM0CQX', { 'anonymize_ip': true});
 <p>I have to really read this paper several times regardless of anything.</p>
 <p>In addition, I use some kind of “paper gestalt” – does it looks as high quality work? Isn’t the title over-keyworded and so on – this kind of things are hard to verbalize.</p>
 </section>
-<section id="use-arxiv-sanity-not-arxiv-feed" class="level1">
-<h1>Use arXiv-sanity, not arXiv feed</h1>
+<section id="use-arxiv-sanity-not-arxiv-feed" class="level2">
+<h2 class="anchored" data-anchor-id="use-arxiv-sanity-not-arxiv-feed">Use arXiv-sanity, not arXiv feed</h2>
 <p>First, given the over-whelming popularity of this site, sometimes it is down. That is good - if it is down, then I do not check papers today. Nothing bad would happen is I skip paper reading today.</p>
 <p>Second, it shows first 8 pages thumbnails and the abstracts. This helps to make a more informed decision on whether to download the paper or not.</p>
-<section id="additional-filtered-sources-of-papers" class="level3">
-<h3 class="anchored" data-anchor-id="additional-filtered-sources-of-papers">Additional (filtered) sources of papers</h3>
+<section id="additional-filtered-sources-of-papers" class="level4">
+<h4 class="anchored" data-anchor-id="additional-filtered-sources-of-papers">Additional (filtered) sources of papers</h4>
 <ol type="1">
 <li><p>Twitter feed. My twitter is very curated – if someone tweets about the paper, it is going to be relevant</p></li>
 <li><p>ResearchGate “You have a new citation of”. That is mostly the way how I find about the papers, which use <a href="https://github.com/kornia/kornia">kornia</a>, to be promoted on <a href="https://twitter.com/kornia_foss">kornia twitter</a></p></li>
@@ -690,6 +762,19 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Dmytro Mishkin, PhD — <a href="https://dmytro.ai/">dmytro.ai</a> · <a href="https://ducha-aiki.github.io/wide-baseline-stereo-blog/">Wide Baseline Stereo Blog</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>For AI agents: <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a> · <a href="../index.xml">RSS</a></p>
+</div>
+  </div>
+</footer>
 
 
 

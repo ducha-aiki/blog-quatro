@@ -28,7 +28,11 @@ website:
         href: https://x.com/ducha_aiki
       - icon: rss
         href: index.xml
+  page-footer:
+    left: "Dmytro Mishkin, PhD — [dmytro.ai](https://dmytro.ai/) · [Wide Baseline Stereo Blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/)"
+    right: "For AI agents: [llms.txt](/llms.txt) · [llms-full.txt](/llms-full.txt) · [RSS](/index.xml)"
 format:
   html:
     theme: cosmo
+    canonical-url: true
     css: styles.css
