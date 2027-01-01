@@ -6,3 +6,6 @@ freeze: true
 
 # Enable banner style title blocks
 title-block-banner: true
+
+# Author metadata for HTML meta tags, Open Graph, and JSON-LD
+author: "Dmytro Mishkin"

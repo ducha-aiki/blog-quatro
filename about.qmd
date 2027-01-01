@@ -2,24 +2,32 @@
 title: "About"
 description: "Dmytro Mishkin, PhD — computer vision researcher and consultant, Kornia maintainer, author of HardNet, AffNet and LSUV initialization."
 image: profile.jpg
+twitter-card:
+  card-style: summary
 about:
   template: jolla
   links:
+    - icon: globe
+      text: dmytro.ai
+      href: https://dmytro.ai/
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=H72QiF0AAAAJ
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0001-8205-6718
+    - icon: github
+      text: GitHub
+      href: https://github.com/ducha-aiki
     - icon: twitter
-      text: Twitter
+      text: X / Twitter
       href: https://x.com/ducha_aiki
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/dmytromishkin/
-    - icon: github
-      text: Github
-      href: https://github.com/ducha-aiki
-    - icon: globe
-      text: dmytro.ai
-      href: https://dmytro.ai
 ---
 
-I am **Dmytro Mishkin**, a computer vision researcher and consultant based in Prague.
+I am **Dmytro Mishkin**, a computer vision researcher and consultant based in Prague (currently not taking consulting projects).
 
 I did my PhD at [CTU in Prague](https://fel.cvut.cz/en) under the supervision of Prof. Jiri
 Matas, on wide multiple baseline stereo and local features — the workhorse of 3D
@@ -39,4 +47,5 @@ of Ukraine.
 
 This blog is where I write about computer vision, image matching, how research actually gets
 done, and what AI is doing to the way we work. My full CV, publication list and talks live at
-[dmytro.ai](https://dmytro.ai).
+[dmytro.ai](https://dmytro.ai/), and my technical series on wide baseline stereo is at
+[ducha-aiki.github.io/wide-baseline-stereo-blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/).

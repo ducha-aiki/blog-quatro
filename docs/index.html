@@ -80,9 +80,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-author','listing-subtitle','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -149,8 +149,87 @@ window.Quarto = {
 <meta name="twitter:image" content="https://blog.dmytro.ai/profile.jpg">
 <meta name="twitter:creator" content="@ducha_aiki">
 <meta name="twitter:site" content="@ducha_aiki">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://blog.dmytro.ai/">
+<meta property="og:url" content="https://blog.dmytro.ai/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://blog.dmytro.ai/#blog",
+      "url": "https://blog.dmytro.ai/",
+      "name": "Dmytro's Blog",
+      "description": "Notes on computer vision, image matching, deep learning and research by Dmytro Mishkin, PhD — co-author of Kornia, HardNet and AffNet.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://dmytro.ai/#person"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "AI: Enabling, Productivity and Mental Health",
+          "url": "https://blog.dmytro.ai/posts/2026-08-12-ai-enablement-productivity-mental-health.html",
+          "datePublished": "2026-08-12",
+          "description": "Reflections on three years of using AI coding tools in computer vision R&D, university teaching, and personal projects — productivity vs. mental health."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Beer or Trdelnik or The Tale of Data in Computer Vision",
+          "url": "https://blog.dmytro.ai/posts/2025-12-23-Beer-or-trdelnik-data-tale.html",
+          "datePublished": "2025-12-23",
+          "description": "A hands-on Vision and Sports Summer School experiment showing why dataset curation matters more than model tuning in computer vision."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How ChatGPT fared in computer vision course homeworks at CTU in Prague",
+          "url": "https://blog.dmytro.ai/posts/2025-09-17-chatGPT-as-a-student.html",
+          "datePublished": "2025-09-17",
+          "description": "Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT."
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "How I cope with the flood of arXiv papers",
+          "url": "https://blog.dmytro.ai/posts/2021-02-18-how-i-read-arxiv.html",
+          "datePublished": "2021-02-18",
+          "description": "A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage."
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dmytro.ai/#person",
+      "name": "Dmytro Mishkin",
+      "givenName": "Dmytro",
+      "familyName": "Mishkin",
+      "honorificSuffix": "PhD",
+      "alternateName": [
+        "ducha-aiki",
+        "ducha_aiki",
+        "oldufo"
+      ],
+      "url": "https://dmytro.ai/",
+      "image": "https://dmytro.ai/photo.jpg",
+      "email": "mailto:ducha.aiki@gmail.com",
+      "sameAs": [
+        "https://dmytro.ai/",
+        "https://scholar.google.com/citations?user=H72QiF0AAAAJ",
+        "https://orcid.org/0000-0001-8205-6718",
+        "https://github.com/ducha-aiki",
+        "https://x.com/ducha_aiki",
+        "https://www.linkedin.com/in/dmytromishkin/",
+        "https://sigmoid.social/@ducha_aiki",
+        "https://www.kaggle.com/oldufo",
+        "https://ducha-aiki.github.io/wide-baseline-stereo-blog/",
+        "https://cmp.felk.cvut.cz/~mishkdmy/"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 
 <body class="nav-fixed">
@@ -242,10 +321,10 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="Y29tcHV0ZXIlMjB2aXNpb24lMkNyZXNlYXJjaCUyQ3NvZnR3YXJlJTJDQUk=" data-listing-date-sort="1786485600000" data-listing-file-modified-sort="1786552324840" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1951">
+<div class="quarto-post image-right" data-index="0" data-categories="Y29tcHV0ZXIlMjB2aXNpb24lMkNyZXNlYXJjaCUyQ3NvZnR3YXJlJTJDQUk=" data-listing-date-sort="1786485600000" data-listing-file-modified-sort="1798793210792" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1951">
 <div class="thumbnail">
 <p><a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external"></a></p><a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external">
-<p><img loading="lazy" src="./posts/images/ai-productivity-mental-health.png" class="thumbnail-image"></p>
+<p><img loading="lazy" src="./posts/images/ai-productivity-mental-health.png" class="thumbnail-image" alt="Thumbnail for AI: Enabling, Productivity and Mental Health" width="1485" height="1063" decoding="async"></p>
 </a><p><a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external"></a></p>
 </div>
 <div class="body">
@@ -253,7 +332,7 @@ window.Quarto = {
 <a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external">AI: Enabling, Productivity and Mental Health</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external"></a>
+<a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external">What changed in 3 years?</a>
 </div>
 <div class="listing-categories">
 <div class="listing-category" onclick="window.quartoListingCategory('Y29tcHV0ZXIlMjB2aXNpb24='); return false;">
@@ -270,7 +349,7 @@ AI
 </div>
 </div>
 <div class="listing-description">
-<a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external">What changed in 3 years?</a>
+<a href="./posts/2026-08-12-ai-enablement-productivity-mental-health.html" class="no-external">Reflections on three years of using AI coding tools in computer vision R&amp;D, university teaching, and personal projects — productivity vs.&nbsp;mental health.</a>
 </div>
 </div>
 <div class="metadata">
@@ -278,13 +357,16 @@ AI
 <div class="listing-date">
 Aug 12, 2026
 </div>
+<div class="listing-author">
+Dmytro Mishkin
+</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="Y29tcHV0ZXIlMjB2aXNpb24lMkNyZXNlYXJjaCUyQ3RlYWNoaW5nJTJDQUk=" data-listing-date-sort="1766444400000" data-listing-file-modified-sort="1787330238080" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="729">
+<div class="quarto-post image-right" data-index="1" data-categories="Y29tcHV0ZXIlMjB2aXNpb24lMkNyZXNlYXJjaCUyQ3RlYWNoaW5nJTJDQUk=" data-listing-date-sort="1766444400000" data-listing-file-modified-sort="1798793210791" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="729">
 <div class="thumbnail">
 <p><a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external"></a></p><a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external">
-<p><img loading="lazy" src="./posts/images/beer-trdelnik.jpg" class="thumbnail-image"></p>
+<p><img loading="lazy" src="./posts/images/beer-trdelnik.jpg" class="thumbnail-image" alt="Thumbnail for Beer or Trdelnik or The Tale of Data in Computer Vision" width="256" height="126" decoding="async"></p>
 </a><p><a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external"></a></p>
 </div>
 <div class="body">
@@ -292,7 +374,7 @@ Aug 12, 2026
 <a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external">Beer or Trdelnik or The Tale of Data in Computer Vision</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external"></a>
+<a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external">Some fun for the Vision and Sport Summer School</a>
 </div>
 <div class="listing-categories">
 <div class="listing-category" onclick="window.quartoListingCategory('Y29tcHV0ZXIlMjB2aXNpb24='); return false;">
@@ -309,7 +391,7 @@ AI
 </div>
 </div>
 <div class="listing-description">
-<a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external">Some fun for the Vision and Sport Summer School</a>
+<a href="./posts/2025-12-23-Beer-or-trdelnik-data-tale.html" class="no-external">A hands-on Vision and Sports Summer School experiment showing why dataset curation matters more than model tuning in computer vision.</a>
 </div>
 </div>
 <div class="metadata">
@@ -317,13 +399,16 @@ AI
 <div class="listing-date">
 Dec 23, 2025
 </div>
+<div class="listing-author">
+Dmytro Mishkin
+</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="Y29tcHV0ZXIlMjB2aXNpb24lMkNyZXNlYXJjaCUyQ3RlYWNoaW5nJTJDQUk=" data-listing-date-sort="1758060000000" data-listing-file-modified-sort="1787330238076" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1379">
+<div class="quarto-post image-right" data-index="2" data-categories="Y29tcHV0ZXIlMjB2aXNpb24lMkNyZXNlYXJjaCUyQ3RlYWNoaW5nJTJDQUk=" data-listing-date-sort="1758060000000" data-listing-file-modified-sort="1798793210784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1379">
 <div class="thumbnail">
 <p><a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external"></a></p><a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external">
-<p><img loading="lazy" src="./posts/images/sift-gpt.jpg" class="thumbnail-image"></p>
+<p><img loading="lazy" src="./posts/images/sift-gpt.jpg" class="thumbnail-image" alt="Thumbnail for How ChatGPT fared in computer vision course homeworks at CTU in Prague" width="500" height="777" decoding="async"></p>
 </a><p><a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external"></a></p>
 </div>
 <div class="body">
@@ -331,7 +416,7 @@ Dec 23, 2025
 <a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external">How ChatGPT fared in computer vision course homeworks at CTU in Prague</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external"></a>
+<a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external">Better than average human?</a>
 </div>
 <div class="listing-categories">
 <div class="listing-category" onclick="window.quartoListingCategory('Y29tcHV0ZXIlMjB2aXNpb24='); return false;">
@@ -348,7 +433,7 @@ AI
 </div>
 </div>
 <div class="listing-description">
-<a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external">Better than average human?</a>
+<a href="./posts/2025-09-17-chatGPT-as-a-student.html" class="no-external">Testing how ChatGPT and modern LLMs perform on CTU Prague computer vision coding assignments covering Gaussian blur, Harris corners, and SIFT.</a>
 </div>
 </div>
 <div class="metadata">
@@ -356,13 +441,16 @@ AI
 <div class="listing-date">
 Sep 17, 2025
 </div>
+<div class="listing-author">
+Dmytro Mishkin
+</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="YXJYaXYlMkNyZXNlYXJjaCUyQ3ByZXByaW50cw==" data-listing-date-sort="1613602800000" data-listing-file-modified-sort="1766528195748" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="717">
+<div class="quarto-post image-right" data-index="3" data-categories="YXJYaXYlMkNyZXNlYXJjaCUyQ3ByZXByaW50cw==" data-listing-date-sort="1613602800000" data-listing-file-modified-sort="1798793210772" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="717">
 <div class="thumbnail">
 <p><a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external"></a></p><a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external">
-<p><img loading="lazy" src="./posts/images/arxiv-sanity-small.jpg" class="thumbnail-image"></p>
+<p><img loading="lazy" src="./posts/images/arxiv-sanity-small.jpg" class="thumbnail-image" alt="Thumbnail for How I cope with the flood of arXiv papers" width="371" height="400" decoding="async"></p>
 </a><p><a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external"></a></p>
 </div>
 <div class="body">
@@ -370,7 +458,7 @@ Sep 17, 2025
 <a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external">How I cope with the flood of arXiv papers</a>
 </h3>
 <div class="listing-subtitle">
-<a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external"></a>
+<a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external">hope, that it could help you as well</a>
 </div>
 <div class="listing-categories">
 <div class="listing-category" onclick="window.quartoListingCategory('YXJYaXY='); return false;">
@@ -384,13 +472,16 @@ preprints
 </div>
 </div>
 <div class="listing-description">
-<a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external">hope, that it could help you as well</a>
+<a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external">A practical coarse-to-fine funnel for keeping up with arXiv papers in computer vision and machine learning using arXiv-sanity and fast triage.</a>
 </div>
 </div>
 <div class="metadata">
 <a href="./posts/2021-02-18-how-i-read-arxiv.html" class="no-external">
 <div class="listing-date">
 Feb 18, 2021
+</div>
+<div class="listing-author">
+Dmytro Mishkin
 </div>
 </a>
 </div>
@@ -818,6 +909,19 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Dmytro Mishkin, PhD — <a href="https://dmytro.ai/">dmytro.ai</a> · <a href="https://ducha-aiki.github.io/wide-baseline-stereo-blog/">Wide Baseline Stereo Blog</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>For AI agents: <a href="./llms.txt">llms.txt</a> · <a href="./llms-full.txt">llms-full.txt</a> · <a href="./index.xml">RSS</a></p>
+</div>
+  </div>
+</footer>
 
 
 
