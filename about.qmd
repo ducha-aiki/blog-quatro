@@ -48,4 +48,4 @@ of Ukraine.
 This blog is where I write about computer vision, image matching, how research actually gets
 done, and what AI is doing to the way we work. My full CV, publication list and talks live at
 [dmytro.ai](https://dmytro.ai/), and my technical series on wide baseline stereo is at
-[ducha-aiki.github.io/wide-baseline-stereo-blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/).
+[wbs.dmytro.ai](https://wbs.dmytro.ai/).

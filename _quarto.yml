@@ -29,7 +29,7 @@ website:
       - icon: rss
         href: index.xml
   page-footer:
-    left: "Dmytro Mishkin, PhD — [dmytro.ai](https://dmytro.ai/) · [Wide Baseline Stereo Blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/)"
+    left: "Dmytro Mishkin, PhD — [dmytro.ai](https://dmytro.ai/) · [Wide Baseline Stereo Blog](https://wbs.dmytro.ai/)"
     right: "For AI agents: [llms.txt](/llms.txt) · [llms-full.txt](/llms-full.txt) · [RSS](/index.xml)"
 format:
   html:

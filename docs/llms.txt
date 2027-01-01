@@ -20,7 +20,7 @@ Written by Dmytro Mishkin, PhD — computer vision researcher and consultant
 ## Elsewhere
 
 - [About](https://blog.dmytro.ai/about.html): Dmytro Mishkin, PhD — computer vision researcher and consultant, Kornia maintainer, author of HardNet, AffNet and LSUV initialization.
-- [Wide Baseline Stereo Blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/): long-form technical series on wide baseline stereo, local features, RANSAC, and image matching challenges.
+- [Wide Baseline Stereo Blog](https://wbs.dmytro.ai/): long-form technical series on wide baseline stereo, local features, RANSAC, and image matching challenges. See https://wbs.dmytro.ai/llms.txt for the post index.
 - [Google Scholar](https://scholar.google.com/citations?user=H72QiF0AAAAJ)
 - [ORCID](https://orcid.org/0000-0001-8205-6718)
 - [GitHub](https://github.com/ducha-aiki)

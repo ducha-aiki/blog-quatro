@@ -50,7 +50,7 @@ PERSON_SCHEMA = {
         "https://www.linkedin.com/in/dmytromishkin/",
         "https://sigmoid.social/@ducha_aiki",
         "https://www.kaggle.com/oldufo",
-        "https://ducha-aiki.github.io/wide-baseline-stereo-blog/",
+        "https://wbs.dmytro.ai/",
         "https://cmp.felk.cvut.cz/~mishkdmy/",
     ],
 }
@@ -591,7 +591,7 @@ def write_llms_files(posts: list[dict]) -> None:
         meta = extract_meta(about.read_text(encoding="utf-8"))
         lines.append(f"- [About]({absolute(about)}): {meta['description']}")
     lines += [
-        "- [Wide Baseline Stereo Blog](https://ducha-aiki.github.io/wide-baseline-stereo-blog/): long-form technical series on wide baseline stereo, local features, RANSAC, and image matching challenges.",
+        "- [Wide Baseline Stereo Blog](https://wbs.dmytro.ai/): long-form technical series on wide baseline stereo, local features, RANSAC, and image matching challenges. See https://wbs.dmytro.ai/llms.txt for the post index.",
         "- [Google Scholar](https://scholar.google.com/citations?user=H72QiF0AAAAJ)",
         "- [ORCID](https://orcid.org/0000-0001-8205-6718)",
         "- [GitHub](https://github.com/ducha-aiki)",
