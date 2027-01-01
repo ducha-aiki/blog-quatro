@@ -331,6 +331,7 @@ font-style: inherit;">return</span> out</span></code></pre></div>
 <h3 class="anchored" data-anchor-id="evaluation">Evaluation</h3>
 <p>During the course of the semester, I have prompted the <strong>4o</strong>, <strong>o3mini</strong>, <strong>o3 mini-hight</strong>, and <strong>o1</strong> OpenAI models the same way, saved the <code>.py</code> file and uploaded it to the automatic evaluation system. When the current assignment required the functions from the previous weeks, I imported the ground truth solution – assuming that the students could perfect them via multiple attempts (we allow up to ~50 attempts to reupload homework).</p>
 <p>Here are the results (I added GPT5 later):</p>
+<div class="table-responsive">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -417,11 +418,13 @@ font-style: inherit;">return</span> out</span></code></pre></div>
 </tr>
 </tbody>
 </table>
+</div>
 <p>Overall, LLMs did better, than an average student on their first attempt. If prompted with scores and errors, they were pretty good at fixing their mistakes. This makes me wonder, why people, who obviously used LLM for their assignment still struggle to get high scores. And those, who get the highest scores are mostly NOT using LLMs, given the style and the iterations required to get to the answer.</p>
 <p>Funny enough, the tasks, which students usually struggle with, gave LLMs hard times as well.</p>
 <p>For example, almost everyone missed the following sentence about strict maximum in the <code>nms2d</code> function description.</p>
 <pre><code> (i.e. take to consideration all 8 points in the 3×3 neigborhood and output non-zero only if the center is strictly larger than the neighborhood)</code></pre>
 <p>Two of the tasks are actually benchmark based – patch orientation datection, and SIFT patch descriptor. Here are the results:</p>
+<div class="table-responsive">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 21%">
@@ -468,6 +471,7 @@ font-style: inherit;">return</span> out</span></code></pre></div>
 </tr>
 </tbody>
 </table>
+</div>
 <p>Originally I wanted to evaluate all CV tasks from our course – including retrieval, CNN training, tracking. However, dirung the semester, OpenAI has been updating and changing their models a couple of times, and I lost the motivation to redo the work.</p>
 </section>
 <section id="conclusion" class="level3">

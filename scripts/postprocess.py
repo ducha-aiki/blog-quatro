@@ -425,9 +425,10 @@ def enhance_pages(posts_info: list[dict]) -> int:
             head_injections.append(
                 f'<link rel="alternate" type="text/plain" href="{SITE_URL}/llms.txt" title="LLM summary">'
             )
-            head_injections.append(
-                f'<link rel="alternate" type="text/markdown" href="{SITE_URL}/llms-full.txt" title="Full blog content for LLMs">'
-            )
+            if not rel.startswith("/posts/"):
+                head_injections.append(
+                    f'<link rel="alternate" type="text/markdown" href="{SITE_URL}/llms-full.txt" title="Full blog content for LLMs">'
+                )
         if 'property="og:url"' not in source:
             head_injections.append(
                 f'<meta property="og:url" content="{html.escape(url, quote=True)}">'
